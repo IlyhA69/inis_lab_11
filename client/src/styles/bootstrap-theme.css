@@ -1,0 +1,93 @@
+/* Цвета блога поверх Bootstrap: переменные --bs-* указывают на токены. */
+:root {
+  --bs-body-bg: var(--цвет-фон);
+  --bs-body-color: var(--цвет-текст);
+  --bs-body-font-family: var(--шрифт-текст);
+  --bs-secondary-color: var(--цвет-текст-второй);
+  --bs-border-color: var(--цвет-граница);
+  --bs-border-radius: var(--радиус);
+  --bs-link-color: var(--цвет-акцент);
+  --bs-link-color-rgb: 184, 50, 63;
+  --bs-link-hover-color-rgb: 150, 39, 51;
+  --bs-secondary-rgb: 91, 96, 112;
+  --bs-link-hover-color: var(--цвет-акцент-тёмный);
+  --bs-heading-color: var(--цвет-текст);
+}
+
+h1,
+h2,
+h3,
+.card-title {
+  font-family: var(--шрифт-заголовок);
+  font-weight: 700;
+}
+
+.btn-primary {
+  --bs-btn-bg: var(--цвет-акцент);
+  --bs-btn-border-color: var(--цвет-акцент);
+  --bs-btn-hover-bg: var(--цвет-акцент-тёмный);
+  --bs-btn-hover-border-color: var(--цвет-акцент-тёмный);
+  --bs-btn-active-bg: var(--цвет-акцент-тёмный);
+  --bs-btn-active-border-color: var(--цвет-акцент-тёмный);
+  --bs-btn-disabled-bg: var(--цвет-акцент);
+  --bs-btn-disabled-border-color: var(--цвет-акцент);
+}
+
+.btn-outline-primary {
+  --bs-btn-color: var(--цвет-акцент);
+  --bs-btn-border-color: var(--цвет-граница);
+  --bs-btn-hover-bg: var(--цвет-акцент-фон);
+  --bs-btn-hover-color: var(--цвет-акцент);
+  --bs-btn-hover-border-color: var(--цвет-акцент);
+  --bs-btn-active-bg: var(--цвет-акцент);
+  --bs-btn-active-border-color: var(--цвет-акцент);
+}
+
+.card-img-top {
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+.form-control:focus {
+  border-color: var(--цвет-акцент);
+  box-shadow: 0 0 0 0.2rem var(--цвет-акцент-фон);
+}
+
+.card {
+  --bs-card-bg: var(--цвет-поверхность);
+}
+
+/* Тег статьи: текст второго цвета на сером фоне, контраст 5,2 : 1. */
+.tag {
+  background: var(--цвет-тег);
+  color: var(--цвет-текст-второй);
+  font-weight: 400;
+}
+
+/* Видимый фокус для всех интерактивных элементов. */
+a:focus-visible,
+button:focus-visible,
+.btn:focus-visible,
+.form-control:focus-visible {
+  outline: 3px solid var(--цвет-акцент);
+  outline-offset: 2px;
+  box-shadow: none;
+}
+
+/* Ссылка «Перейти к статьям» видна только при фокусе с клавиатуры. */
+.skip-link {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  z-index: 1100;
+  padding: 8px 16px;
+  border-radius: var(--радиус);
+  background: var(--цвет-текст);
+  color: #fff;
+  transform: translateY(-200%);
+}
+
+.skip-link:focus {
+  transform: none;
+  color: #fff;
+}

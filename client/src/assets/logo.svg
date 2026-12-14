@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="32" viewBox="0 0 120 32" fill="none">
+  <rect x="0" y="2" width="28" height="28" rx="6" fill="#B8323F"/>
+  <rect x="5" y="8" width="18" height="16" rx="2" fill="#FFFFFF"/>
+  <rect x="5" y="8" width="3" height="16" fill="#B8323F"/>
+  <rect x="20" y="8" width="3" height="16" fill="#B8323F"/>
+  <path d="M12 12.5v7l6-3.5-6-3.5z" fill="#B8323F"/>
+  <text x="36" y="23" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="700" fill="#1E2330">Кадр</text>
+</svg>
